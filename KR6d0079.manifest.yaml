@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0079_000.yaml, hash: 'sha256:f34d8ca58d2c6f13b200ebbb61f12f7627e5e2d5c2ff742aa1586ab3701d9fa7'}
-  - {seq: 1, filename: KR6d0079_001.yaml, hash: 'sha256:74fba92e27fc114c6685b5db00266cbc33485ad9ec0939300ec3b425840c15e2'}
+  - {seq: 0, filename: KR6d0079_000.yaml, hash: 'sha256:1d7700249a7c1e267afdd4338af20f24c000d4084e7d1d33b2ca88f69d052a51'}
+  - {seq: 1, filename: KR6d0079_001.yaml, hash: 'sha256:4888789effa6324c4c4289891f57e6f87c048922292a2d6c8f08a2d574506b04'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0079_000.markers.yaml, hash: 'sha256:480280f07a06fddeff5d82cc90cc45ea5b254271f58969c70c16f19ad853ba20'}
-  - {seq: 1, role: markers, filename: assets/KR6d0079_001.markers.yaml, hash: 'sha256:d5632635a92c76a3f8b8a48a074be390aabdfe93b6c4b607b0b5b0af9d624623'}
+  - {seq: 0, role: markers, filename: assets/KR6d0079_000.markers.yaml, hash: 'sha256:e4454fcdb95f319cb7e5faf7294658998fab5be58c7a5beded7b6cbbeec61882'}
+  - {seq: 1, role: markers, filename: assets/KR6d0079_001.markers.yaml, hash: 'sha256:40de7d0d553491f1cc7b7ae8d38ca6105b86e3a657fd7c446dbe75d0c390b87d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -347,7 +347,4 @@ table_of_contents:
   label: 普賢菩薩勸發品第二十八
   type: mulu
   level: 1
-hash: sha256:96a7b4a1c16ad84ab5f56216d3f1ec0b45fabc73209f500a772afb0567557324
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a6a9efe1663452f1cfc934f9c25332ad360f3e7827926fa95a9af829eb3bdb5a
