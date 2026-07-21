@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0079_000-X.yaml, hash: 'sha256:1d7700249a7c1e267afdd4338af20f24c000d4084e7d1d33b2ca88f69d052a51'}
+  - {seq: 0, filename: KR6d0079_000-X.yaml, hash: 'sha256:c4be7712f191a56c5d4013ad3978ac01d78cf14ed55ac6a47c7cf6981cf475c5'}
   - {seq: 1, filename: KR6d0079_001-X.yaml, hash: 'sha256:4888789effa6324c4c4289891f57e6f87c048922292a2d6c8f08a2d574506b04'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0079_000-X.markers.yaml, hash: 'sha256:fe29f3780e67d6a38752e40b2e6e0a006a27104fcc52e3d4436c8baac46ae79f'}
+  - {seq: 0, role: markers, filename: assets/KR6d0079_000-X.markers.yaml, hash: 'sha256:ec7f6bfb96c93b3fb88426ac3fb057588cceb5b2643afdf7da9ce10e35b719be'}
   - {seq: 1, role: markers, filename: assets/KR6d0079_001-X.markers.yaml, hash: 'sha256:7f2be4428614936a39e6118a46afa84fb587725c846dc8be5ab8282deabdac03'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6d0079_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 613-A
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0079_X_000-mulu-2
     span:
-    - front
+    - body
     - 374
     - 374
   label: No. 613-B 妙法蓮華經意語序
@@ -345,4 +345,4 @@ table_of_contents:
   label: 普賢菩薩勸發品第二十八
   type: mulu
   level: 1
-hash: sha256:c6b91cc4ac714bcc4416995f5581b65ff7ae18ec619e9cc7c3caebc2fe36826e
+hash: sha256:703a4dfebbeb48aa546f6ff39c5bc6b54a86de4be1cc9ee329586bc83590d4c2
